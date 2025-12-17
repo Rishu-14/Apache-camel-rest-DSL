@@ -1,0 +1,8 @@
+com\example\camel\CamelRestApplication.class
+com\example\camel\routes\UtilityRoute.class
+com\example\camel\processor\DynamicHeaderProcessor.class
+com\example\camel\routes\DirectRoute.class
+com\example\camel\routes\RestRoute.class
+com\example\camel\User.class
+com\example\camel\CamelRestApplicationTest.class
+com\example\camel\processor\ResponseEnrichmentProcessor.class

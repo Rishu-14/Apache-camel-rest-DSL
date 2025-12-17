@@ -1,0 +1,20 @@
+[
+  {
+    "id": "001",
+    "name": "John Doe",
+    "email": "john.doe@company.com",
+    "department": "Engineering"
+  },
+  {
+    "id": "002",
+    "name": "Jane Smith",
+    "email": "jane.smith@company.com",
+    "department": "Product"
+  },
+  {
+    "id": "003",
+    "name": "Bob Johnson",
+    "email": "bob.johnson@company.com",
+    "department": "Sales"
+  }
+]
